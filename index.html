@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <meta name="description" content="Portfolio of Gourisha Rathore — Full Stack Developer crafting modern, performant web experiences.">
+    <meta name="author" content="Gourisha Rathore">
+    <meta property="og:title" content="Gourisha Rathore — Portfolio">
+    <meta property="og:description" content="Explore projects, skills, and contact details. Modern UI with interactive ripple background.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content=".vscode/images/logo.png">
+    <meta property="og:url" content="/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Gourisha Rathore — Portfolio">
+    <meta name="twitter:description" content="Full Stack Developer portfolio with polished UI and effects.">
+</head>
+<body>
+    <!-- Water Ripple Canvas Background -->
+    <canvas id="waterCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Home">
+                <img src="logo.png" alt="Company Logo" class="logo-img" />
+            </a>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Photo -->
+    <section id="home" class="hero">
+        <div class="hero-wrapper">
+            <div class="hero-content">
+                <h1 class="hero-title">Hello, I'm <span class="highlight">Gourisha Rathore</span></h1>
+                <p class="hero-subtitle">I'm a <span class="typing-text"></span><span class="cursor">|</span></p>
+                <p class="hero-description">Creating beautiful, functional digital experiences with modern technologies</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="resume.pdf" download class="btn btn-secondary">Download Resume</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/gourisha-rathore-b80826294" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="https://github.com/gourisha04" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter" title="Twitter" aria-disabled="true"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    <a href="mailto:gourisharathore@gmail.com" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="photo-frame">
+                    <img src="profile.jpg" alt="Profile Photo" class="profile-photo" loading="lazy">
+                    <div class="photo-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-content">
+                    <h2 class="section-title">About Me</h2>
+                    <p>I'm a passionate developer with expertise in building scalable web applications. With a strong foundation in computer science and years of professional experience, I've worked with leading companies to deliver high-quality software solutions.</p>
+                    <p>I'm dedicated to continuous learning and staying updated with the latest technologies. My goal is to contribute to innovative projects that make a real impact.</p>
+                </div>
+                <div class="about-image">
+                    <img src="about.png" alt="Cutout portrait of Gourisha" class="about-img" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-paint-brush"></i> Frontend</h3>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-check-circle"></i> HTML5 & CSS3</li>
+                        <li><i class="fas fa-check-circle"></i> JavaScript (ES6+)</li>
+                        <li><i class="fas fa-check-circle"></i> React / Vue.js</li>
+                        <li><i class="fas fa-check-circle"></i> Responsive Design</li>
+                        <li><i class="fas fa-check-circle"></i> Tailwind CSS</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-check-circle"></i> Node.js / Express</li>
+                        <li><i class="fas fa-check-circle"></i> Python / Django</li>
+                        <li><i class="fas fa-check-circle"></i> RESTful APIs</li>
+                        <li><i class="fas fa-check-circle"></i> MongoDB / SQL</li>
+                        <li><i class="fas fa-check-circle"></i> Firebase</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                    <ul class="skill-list">
+                        <li><i class="fas fa-check-circle"></i> Git / GitHub</li>
+                        <li><i class="fas fa-check-circle"></i> Docker</li>
+                        <li><i class="fas fa-check-circle"></i> AWS / Cloud</li>
+                        <li><i class="fas fa-check-circle"></i> DevOps</li>
+                        <li><i class="fas fa-check-circle"></i> Agile</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-code"></i></div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack solution with payment integration and admin dashboard.</p>
+                        <div class="project-tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span></div>
+                        <div class="project-links"><a href="#" class="link-btn">View</a><a href="#" class="link-btn">GitHub</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>Mobile-responsive with real-time updates and collaboration.</p>
+                        <div class="project-tags"><span class="tag">Vue.js</span><span class="tag">Firebase</span><span class="tag">CSS3</span></div>
+                        <div class="project-links"><a href="#" class="link-btn">View</a><a href="#" class="link-btn">GitHub</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-chart-line"></i></div>
+                    <div class="project-content">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Real-time data visualization and reporting platform.</p>
+                        <div class="project-tags"><span class="tag">React</span><span class="tag">Python</span><span class="tag">PostgreSQL</span></div>
+                        <div class="project-links"><a href="#" class="link-btn">View</a><a href="#" class="link-btn">GitHub</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-brain"></i></div>
+                    <div class="project-content">
+                        <h3>AI Chatbot Integration</h3>
+                        <p>NLP and machine learning for customer support automation.</p>
+                        <div class="project-tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">APIs</span></div>
+                        <div class="project-links"><a href="#" class="link-btn">View</a><a href="#" class="link-btn">GitHub</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-lock"></i></div>
+                    <div class="project-content">
+                        <h3>Secure Payment Gateway</h3>
+                        <p>Enterprise-level processing with encryption and compliance.</p>
+                        <div class="project-tags"><span class="tag">Node.js</span><span class="tag">Stripe</span><span class="tag">Security</span></div>
+                        <div class="project-links"><a href="#" class="link-btn">View</a><a href="#" class="link-btn">GitHub</a></div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-cloud"></i></div>
+                    <div class="project-content">
+                        <h3>Cloud Storage Solution</h3>
+                        <p>Scalable storage with file management and sharing features.</p>
+                        <div class="project-tags"><span class="tag">AWS</span><span class="tag">React</span><span class="tag">Docker</span></div>
+                        <div class="project-links"><a href="#" class="link-btn">View</a><a href="#" class="link-btn">GitHub</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <p><a href="mailto:gourisharathore@gmail.com">gourisharathore@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone</h4>
+                        <p><a href="tel:+919893920815">+91 9893920815</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p><a href="https://www.google.com/maps?q=Gwalior,+India" target="_blank" rel="noopener">Gwalior, India</a></p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Gourisha Rathore. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/gourisha-rathore-b80826294" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/gourisha04" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
